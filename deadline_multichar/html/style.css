@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+body {
+    display: none;
+    margin: 0;
+    background: transparent;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#multichar-container {
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle, rgba(20, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.9) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header h1 {
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 60px;
+    color: #ff0000;
+    margin: 0;
+    text-shadow: 0 0 20px #8a0303;
+}
+
+#slots-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.slot {
+    width: 250px;
+    height: 350px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #333;
+    transition: 0.3s;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.slot:hover {
+    border-color: #8a0303;
+    transform: scale(1.05);
+}
+
+.slot-name {
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+}
+
+.slot-job {
+    color: #888;
+    font-size: 12px;
+    text-align: center;
+}
+
+.btn-play,
+.btn-create {
+    background: #8a0303;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}

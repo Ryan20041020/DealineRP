@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+body {
+    display: none;
+    background: transparent;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+#garage-menu {
+    position: absolute;
+    left: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 320px;
+    background: rgba(5, 5, 5, 0.95);
+    border: 2px solid #8a0303;
+    color: white;
+}
+
+.header {
+    background: #000;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #8a0303;
+}
+
+h1 {
+    font-family: 'Cinzel Decorative', cursive;
+    color: #ff0000;
+    margin: 0;
+}
+
+.item {
+    padding: 15px;
+    border-bottom: 1px solid #222;
+    transition: 0.2s;
+    font-weight: bold;
+    color: #888;
+}
+
+.item.selected {
+    background: #8a0303;
+    color: white;
+    padding-left: 25px;
+}
+
+.footer {
+    padding: 10px;
+    font-size: 10px;
+    text-align: center;
+    color: #444;
+}

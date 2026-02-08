@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div id="dev-menu">
+        <div class="header">
+            <h1>DEV TOOLS</h1>
+            <p>ARKOLIOS REQUIEM</p>
+        </div>
+        <div class="content">
+            <button class="btn" onclick="action('heal')">❤️ SOIN COMPLET</button>
+            <button class="btn" onclick="action('tp_marker')">📍 TP MARQUEUR</button>
+            <button class="btn" onclick="action('copy_coords')">📋 COORDONNÉES (LOGS)</button>
+
+            <div class="input-group">
+                <input type="text" id="veh-model" placeholder="Modèle véhicule...">
+                <button class="btn-small" onclick="spawnVeh()">SPAWN</button>
+            </div>
+        </div>
+        <button class="btn-close" onclick="closeMenu()">FERMER</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div id="world-menu">
+        <div class="header">
+            <h1>WORLD</h1>
+            <p>REQUIEM CONTROL</p>
+        </div>
+        <div class="section">TEMPS</div>
+        <button class="btn" onclick="setTime(6)">AUBE</button>
+        <button class="btn" onclick="setTime(12)">MIDI</button>
+        <button class="btn" onclick="setTime(0)">NUIT</button>
+
+        <div class="section">MÉTÉO</div>
+        <button class="btn" onclick="setWeather('EXTRASUNNY')">SOLEIL</button>
+        <button class="btn" onclick="setWeather('RAIN')">PLUIE</button>
+        <button class="btn" onclick="setWeather('THUNDER')">ORAGE</button>
+
+        <button class="btn-close" onclick="closeMenu()">FERMER</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

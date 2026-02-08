@@ -1,0 +1,75 @@
+/* Restauration de tes dégradés originaux */
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: none;
+}
+
+#hud-container {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.stat-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-box {
+    width: 30px;
+    height: 30px;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.icon-box img {
+    width: 18px;
+    height: 18px;
+}
+
+.bar-container {
+    flex: 1;
+    height: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    transition: width 0.3s ease-in-out;
+}
+
+
+/* Styles originaux Arkolios */
+
+.health {
+    background: linear-gradient(90deg, #ff4b2b, #ff416c);
+    box-shadow: 0 0 8px #ff416c;
+}
+
+.armor {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    box-shadow: 0 0 8px #0072ff;
+}
+
+.hunger {
+    background: linear-gradient(90deg, #f2994a, #f2c94c);
+    box-shadow: 0 0 8px #f2994a;
+}
+
+.thirst {
+    background: linear-gradient(90deg, #2af598, #009efd);
+    box-shadow: 0 0 8px #2af598;
+}

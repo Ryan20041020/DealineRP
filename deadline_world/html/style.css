@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+body {
+    display: none;
+    background: transparent;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#world-menu {
+    position: absolute;
+    right: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 250px;
+    background: rgba(0, 0, 0, 0.9);
+    border: 2px solid #8a0303;
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Cinzel Decorative', cursive;
+    color: #ff0000;
+    text-align: center;
+    margin: 0;
+}
+
+.section {
+    color: #555;
+    font-size: 10px;
+    margin: 15px 0 5px 0;
+    border-bottom: 1px solid #222;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #111;
+    border: 1px solid #333;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.btn:hover {
+    background: #8a0303;
+}
+
+.btn-close {
+    width: 100%;
+    margin-top: 10px;
+    background: #333;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}

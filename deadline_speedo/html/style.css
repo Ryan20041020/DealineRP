@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Roboto:wght@900&display=swap');
+body {
+    background: transparent;
+    overflow: hidden;
+}
+
+.speedo-container {
+    display: none;
+    /* Caché par défaut */
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    text-align: right;
+}
+
+.speed-value {
+    font-family: 'Roboto', sans-serif;
+    font-size: 80px;
+    font-weight: 900;
+    color: white;
+    text-shadow: 4px 4px 0px #8a0303;
+    /* Ombre rouge sang */
+    line-height: 0.8;
+}
+
+.speed-unit {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 20px;
+    color: #ff0000;
+    letter-spacing: 5px;
+    margin-right: 5px;
+    text-shadow: 0 0 10px #ff0000;
+}

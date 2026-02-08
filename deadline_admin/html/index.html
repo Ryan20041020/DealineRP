@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div id="admin-panel">
+        <div class="sidebar">
+            <div class="logo">REQUIEM</div>
+            <button onclick="showTab('resources')">📦 SCRIPTS</button>
+            <button onclick="showTab('players')">👥 JOUEURS</button>
+            <button onclick="showTab('self')">⚡ SOI-MÊME</button>
+            <button class="close-btn" onclick="closeMenu()">QUITTER</button>
+        </div>
+
+        <div class="main-content">
+            <div id="resources" class="tab active">
+                <h2>Gestionnaire de Ressources</h2>
+                <div id="res-list"></div>
+            </div>
+            <div id="players" class="tab">
+                <h2>Liste des Âmes Connectées</h2>
+                <div id="plr-list"></div>
+            </div>
+            <div id="self" class="tab">
+                <h2>Outils Personnels</h2>
+                <button onclick="selfAction('heal')">Soin Complet</button>
+                <button onclick="selfAction('noclip')">NoClip (Mode Spectre)</button>
+                <button onclick="selfAction('revive')">S'auto-revive</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
